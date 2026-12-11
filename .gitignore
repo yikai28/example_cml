@@ -1,0 +1,19 @@
+# Generated ML artifacts
+metrics.txt
+plot.png
+report.md
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+
+# Local secrets / environment files
+.env
+.env.*
